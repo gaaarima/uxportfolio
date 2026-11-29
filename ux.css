@@ -1,5 +1,4 @@
 /* UX portfolio additions on top of styles.css + home.css */
-.ux-hero .display { font-size: min(17vw, 26vh); }
 .ux-hero__kicker { font-size: .82rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.85); margin-bottom: 1.2rem; }
 .ux-hero__lead { max-width: 46ch; margin-top: 1.4rem; font-size: clamp(1.05rem, 1.8vw, 1.3rem); line-height: 1.55; color: rgba(255,255,255,.92); }
 
@@ -23,3 +22,13 @@
 @media (max-width: 1000px) { .ux-do__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .home-work .ux-tiles--2 { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .ux-do__list { grid-template-columns: 1fr; } }
+
+/* Hero: same "Portfolio 2026" scale as the main site, tuned for phones */
+.ux-hero .display { font-size: min(21vw, 27vh); }
+@media (max-width: 640px) {
+  .ux-hero { min-height: auto; padding-block: 3.5rem 4rem; }
+  .ux-hero__kicker { font-size: .7rem; letter-spacing: .1em; line-height: 1.6; }
+  .ux-hero .display { font-size: 24vw; }
+  .ux-hero__lead { font-size: 1rem; }
+  .ux-hero .home-hero__cta .btn { flex: 1 1 100%; justify-content: center; }
+}
