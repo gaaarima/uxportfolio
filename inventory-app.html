@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory App — Google UX Capstone · Garima Shrestha</title>
+  <meta name="description" content="Part 1 of 2: my Google UX capstone. An inventory app for restaurant managers, from interviews to usability-tested prototype." />
+  <meta name="theme-color" content="#0C45B0" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Garima Shrestha — UX Portfolio" />
+  <meta property="og:title" content="Inventory App — Google UX Capstone · Garima Shrestha" />
+  <meta property="og:description" content="Part 1 of 2: my Google UX capstone. An inventory app for restaurant managers, from interviews to usability-tested prototype." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="case-behance.css?v=12" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" media="(prefers-color-scheme: light)" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64-white.png" media="(prefers-color-scheme: dark)" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap nav">
+      <a href="index.html" class="brand">Garima<span class="dot">.</span></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">≡</button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#work" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+        <a href="assets/Garima-Shrestha-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="bp">
+
+    <!-- COVER -->
+    <section class="bp-cover wrap">
+      <div class="bp-cover__text">
+        <h1 class="cs-title reveal">Inventory App</h1>
+        <p class="cs-tagline reveal" data-delay="1">My first UX project: a mobile app that helps restaurant managers count and reorder stock, designed end to end for the Google UX Design Certificate.</p>
+        <div class="snapshot reveal" data-delay="2">
+          <div class="snapshot__cell"><div class="snapshot__k">Role</div><div class="snapshot__v">UX Designer &amp; Researcher</div></div>
+          <div class="snapshot__cell"><div class="snapshot__k">Timeline</div><div class="snapshot__v">Sep 2024 – Mar 2025</div></div>
+          <div class="snapshot__cell"><div class="snapshot__k">Tools</div><div class="snapshot__v">Figma, Illustrator</div></div>
+          <div class="snapshot__cell"><div class="snapshot__k">Deliverables</div><div class="snapshot__v">Wireframes, prototypes, 2 usability studies</div></div>
+        </div>
+      </div>
+      <div class="bp-cover__phones reveal" data-delay="1" aria-hidden="true">
+        <figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-scanner.png?v=2" alt="" loading="lazy" /></div></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-home.png?v=2" alt="" loading="lazy" /></div></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-veg.png?v=2" alt="" loading="lazy" /></div></figure>
+      </div>
+    </section>
+
+    <!-- DESIGN THINKING -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Design thinking</h2>
+      <ol class="bp-steps reveal">
+        <li><span class="bp-steps__n">1</span><b>Empathize</b><p>Interviewed restaurant managers and owners about their daily counts and orders.</p></li>
+        <li><span class="bp-steps__n">2</span><b>Define</b><p>Three pain points: counting takes time, people forget, and most apps are built for warehouses.</p></li>
+        <li><span class="bp-steps__n">3</span><b>Ideate</b><p>Paper sketches of one core flow: open the app, scan an item, add or subtract stock.</p></li>
+        <li><span class="bp-steps__n">4</span><b>Prototype</b><p>Digital wireframes, a lo-fi prototype, then a hi-fi prototype in Figma.</p></li>
+        <li><span class="bp-steps__n">5</span><b>Test</b><p>Two rounds of in-person usability testing, one on each prototype.</p></li>
+      </ol>
+      <div class="bp-persona reveal">
+        <div><div class="persona__name">Sugam Pokhrel</div><div class="persona__role">Restaurant manager · persona</div></div>
+        <p>“Even with a thorough list, we're human — we forget sometimes.”</p>
+        <p class="bp-persona__goal"><b>Goal:</b> keep stock flowing with no shortages and no scramble, in an app quick enough to use mid-shift.</p>
+      </div>
+    </section>
+
+    <!-- FLOW CHART -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Flow chart</h2>
+      <div class="bp-flow reveal" tabindex="0" aria-label="User flow chart, scroll horizontally on small screens">
+        <svg viewBox="0 0 1000 330" role="img" aria-labelledby="flowT">
+          <title id="flowT">User flow: open the app, see live counts on the home screen, choose add or subtract, scan the item, confirm, and the stock updates. From home you can also open the menu for items, alerts and profile. A low-stock alert asks whether to add the item to the order list.</title>
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15110F"/></marker></defs>
+          <g font-family="Plus Jakarta Sans, sans-serif" font-size="14" text-anchor="middle">
+            <g class="n"><rect x="10" y="40" width="120" height="48" rx="24"/><text x="70" y="69">Open app</text></g>
+            <g class="n n--b"><rect x="170" y="40" width="140" height="48" rx="10"/><text x="240" y="62">Home</text><text x="240" y="79" font-size="11">live stock counts</text></g>
+            <g class="n"><rect x="350" y="40" width="140" height="48" rx="10"/><text x="420" y="69">Add / Subtract</text></g>
+            <g class="n"><rect x="530" y="40" width="120" height="48" rx="10"/><text x="590" y="69">Scan item</text></g>
+            <g class="d"><path d="M745 22 L800 64 L745 106 L690 64 Z"/><text x="745" y="69" font-size="12">Confirm?</text></g>
+            <g class="n n--g"><rect x="840" y="40" width="150" height="48" rx="24"/><text x="915" y="69">Stock updated</text></g>
+            <g fill="none" stroke="#15110F" stroke-width="1.6" marker-end="url(#ar)">
+              <path d="M130 64H168"/><path d="M310 64H348"/><path d="M490 64H528"/><path d="M650 64H688"/><path d="M800 64H838"/>
+              <path d="M745 106V140H590V90"/>
+              <path d="M240 88V190"/><path d="M240 214H330"/><path d="M240 214V290H330"/>
+              <path d="M450 214H530"/><path d="M450 290H530"/>
+              <path d="M660 290H738"/>
+            </g>
+            <text x="815" y="56" font-size="11">yes</text><text x="668" y="134" font-size="11">no, rescan</text>
+            <g class="n"><rect x="180" y="190" width="120" height="48" rx="10"/><text x="240" y="219">Menu</text></g>
+            <g class="n"><rect x="332" y="190" width="118" height="48" rx="10"/><text x="391" y="219">Items</text></g>
+            <g class="n"><rect x="532" y="190" width="130" height="48" rx="10"/><text x="597" y="219">Item profile</text></g>
+            <g class="n"><rect x="332" y="266" width="118" height="48" rx="10"/><text x="391" y="295">Alerts</text></g>
+            <g class="n n--r"><rect x="532" y="266" width="128" height="48" rx="10"/><text x="596" y="288">Low stock</text><text x="596" y="305" font-size="11">add to order list?</text></g>
+            <g class="n n--g"><rect x="740" y="266" width="130" height="48" rx="24"/><text x="805" y="295">Order list</text></g>
+          </g>
+        </svg>
+        <div class="bp-flow__mobile"><div class="bp-flow__row"><span class="bp-flow__label">Update stock</span><ol class="bp-path"><li><span class="bp-node bp-node--pill">Open app</span></li><li><span class="bp-node bp-node--b">Home<small>live stock counts</small></span></li><li><span class="bp-node">Add / Subtract</span></li><li><span class="bp-node">Scan item</span></li><li><span class="bp-node bp-node--y">Confirm?<small>no: rescan the item</small></span></li><li><span class="bp-node bp-node--g bp-node--pill">Stock updated</span></li></ol></div><div class="bp-flow__row"><span class="bp-flow__label">Browse items</span><ol class="bp-path"><li><span class="bp-node bp-node--b">Menu</span></li><li><span class="bp-node">Items</span></li><li><span class="bp-node">Item profile</span></li></ol></div><div class="bp-flow__row"><span class="bp-flow__label">Stay stocked</span><ol class="bp-path"><li><span class="bp-node bp-node--b">Menu</span></li><li><span class="bp-node">Alerts</span></li><li><span class="bp-node bp-node--r">Low stock<small>add to order list?</small></span></li><li><span class="bp-node bp-node--g bp-node--pill">Order list</span></li></ol></div></div>
+      </div>
+    </section>
+
+    <!-- WIREFRAME -->
+    <section class="bp-sec wrap">
+      <div class="bp-split">
+        <div class="bp-split__text reveal">
+          <h2 class="bp-h">Wireframe</h2>
+          <p>Paper sketches became digital wireframes, then a clickable lo-fi prototype. The layout kept the scan button and add or subtract one tap from home.</p>
+        </div>
+        <div class="bp-canvas reveal" data-delay="1"><div class="bp-grid"><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-dashboard.png" alt="Wireframe dashboard with inventory summary, scan shortcut and vendors" loading="lazy" /></div><figcaption>Dashboard</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-menu.png" alt="Wireframe menu with settings, dashboard, notification, item log, history and sign out" loading="lazy" /></div><figcaption>Menu</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-scanner.png" alt="Wireframe scanner with add and subtract" loading="lazy" /></div><figcaption>Scanner</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-confirm.png" alt="Wireframe scan confirmation asking to add more items" loading="lazy" /></div><figcaption>Scan confirm</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-items.png" alt="Wireframe item list with search" loading="lazy" /></div><figcaption>Items</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-details.png" alt="Wireframe item details page" loading="lazy" /></div><figcaption>Item details</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-alerts.png" alt="Wireframe stock alerts" loading="lazy" /></div><figcaption>Alerts</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-wire-added.png" alt="Wireframe item added message" loading="lazy" /></div><figcaption>Item added</figcaption></figure></div></div>
+      </div>
+    </section>
+
+    <!-- USER INTERFACE -->
+    <section class="bp-sec wrap">
+      <div class="bp-split">
+        <div class="bp-split__text reveal">
+          <h2 class="bp-h">User interface</h2>
+          <p>The final design: calm purple with colour-coded stock tiles, a scanner with manual entry as a backup, and category lists that flag anything below its minimum level.</p>
+          <p><a href="https://www.figma.com/design/SWznY3ZKtLvxzbPuDaISL3/Inventory-app?t=EHQgOgSxjLslM8pS-1" class="link-underline" target="_blank" rel="noopener">View the prototype in Figma →</a></p>
+        </div>
+        <div class="bp-canvas reveal" data-delay="1"><div class="bp-grid bp-grid--5"><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-home.png?v=2" alt="Final home screen with in-stock, low-stock, out-of-stock and vendor counts and an alert list" loading="lazy" /></div><figcaption>Home</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-scanner.png?v=2" alt="Final scanner screen with camera view and manual barcode entry" loading="lazy" /></div><figcaption>Scanner</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-manual.png?v=2" alt="Final item screen with stock details, add and remove stock, quantity and update" loading="lazy" /></div><figcaption>Item &amp; update</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-alcohol.png?v=2" alt="Final alcohol stock list with status and minimum levels" loading="lazy" /></div><figcaption>Alcohol list</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-veg.png?v=2" alt="Final vegetables stock list with status and minimum levels" loading="lazy" /></div><figcaption>Vegetables list</figcaption></figure></div></div>
+      </div>
+    </section>
+
+    <!-- TESTING -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Usability testing: before and after</h2>
+      <div class="bp-rounds reveal">
+        <div class="bp-round"><b>Round 1 · lo-fi</b><p>Users wanted a clearer flow with a back button, easier scanning and an organised item list.</p></div>
+        <div class="bp-round"><b>Round 2 · hi-fi</b><p>Users wanted a tabulated item list, icons for quick access and more information on the home screen.</p></div>
+      </div>
+      <div class="bp-ba reveal">
+        <div class="bp-ba__row"><span class="bp-ba__tag bp-ba__tag--before">Before · first hi-fi</span><div class="bp-canvas"><div class="bp-grid"><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-dashboard.png" alt="First hi-fi home screen in yellow" loading="lazy" /></div><figcaption>Home</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-scanner.png" alt="First hi-fi scanner in yellow" loading="lazy" /></div><figcaption>Scanner</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-item.png" alt="First hi-fi item profile in yellow" loading="lazy" /></div><figcaption>Item</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-notifications.png" alt="First hi-fi alerts in yellow" loading="lazy" /></div><figcaption>Alerts</figcaption></figure></div></div></div>
+        <div class="bp-ba__row"><span class="bp-ba__tag bp-ba__tag--after">After testing · final</span><div class="bp-canvas"><div class="bp-grid"><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-home.png?v=2" alt="Final home screen" loading="lazy" /></div><figcaption>Home</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-scanner.png?v=2" alt="Final scanner" loading="lazy" /></div><figcaption>Scanner</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-manual.png?v=2" alt="Final item and update screen" loading="lazy" /></div><figcaption>Item</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-alcohol.png?v=2" alt="Final stock list with status" loading="lazy" /></div><figcaption>Stock list</figcaption></figure></div></div></div>
+      </div>
+    </section>
+
+    <!-- DESIGN SYSTEM -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Design system</h2>
+      <div class="bp-ds reveal">
+        <div class="bp-ds__block">
+          <h3>Colour</h3>
+          <ul class="bp-swatches">
+            <li><i style="background:#876AD6"></i><b>Primary</b><span>#876AD6</span></li>
+            <li><i style="background:#E0FCE6"></i><b>In stock</b><span>#E0FCE6</span></li>
+            <li><i style="background:#FFF6D9"></i><b>Low stock</b><span>#FFF6D9</span></li>
+            <li><i style="background:#F9DCDC"></i><b>Out of stock</b><span>#F9DCDC</span></li>
+            <li><i style="background:#EDE9F9"></i><b>Vendors</b><span>#EDE9F9</span></li>
+            <li><i style="background:#100101"></i><b>Text</b><span>#100101</span></li>
+          </ul>
+        </div>
+        <div class="bp-ds__block">
+          <h3>Accessibility choices</h3>
+          <ul class="bp-chips">
+            <li>Icons plus labels</li><li>Back button on every screen</li><li>High-contrast text</li><li>Item photos</li><li>Colour-coded stock states</li><li>One-tap scan</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTCOME -->
+    <section class="bp-sec wrap">
+      <div class="bp-outcome reveal">
+        <h2 class="bp-h">Outcome</h2>
+        <p>A tested hi-fi prototype whose home screen answers the manager's first question, “what do I need to order?”, in one glance. As my first UX project, it taught me to design for how people actually work, not how a process looks on paper.</p>
+        <a href="pints-of-joy.html" class="btn">Part 2: Pints of Joy, the real build <span class="arrow">→</span></a>
+      </div>
+    </section>
+
+    <section class="section--tight wrap reveal">
+      <a href="index.html#work" class="link-underline">← Back to all case studies</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <div>
+        <a class="foot-big foot-next" href="fittrack.html">Next: FitTrack <span aria-hidden="true">→</span></a>
+        <div class="foot-meta" style="margin-top:1.5rem;">© 2026 Garima Shrestha. All rights reserved.</div>
+      </div>
+      <div class="foot-links">
+        <a href="mailto:gaaarima11@gmail.com" class="link-underline">Email</a>
+        <a href="assets/Garima-Shrestha-Resume.pdf" class="link-underline" target="_blank" rel="noopener">Resume</a>
+        <a href="index.html#work" class="link-underline">All case studies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js?v=3"></script>
+  <script src="zoom.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* UX portfolio additions on top of styles.css + home.css */
+.ux-hero .display { font-size: min(17vw, 26vh); }
+.ux-hero__kicker { font-size: .82rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.85); margin-bottom: 1.2rem; }
+.ux-hero__lead { max-width: 46ch; margin-top: 1.4rem; font-size: clamp(1.05rem, 1.8vw, 1.3rem); line-height: 1.55; color: rgba(255,255,255,.92); }
+
+.ux-count { font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.ux-subhead { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.home-work .ux-tiles--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-work .ux-tiles--2 .tile__img { aspect-ratio: 16 / 10; }
+.ux-meta { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: .9rem 0 0; }
+.ux-meta li { font-size: .76rem; padding: .3rem .65rem; border-radius: 999px; background: #fff; border: 1px solid var(--line); color: var(--ink-soft); }
+
+.ux-do { padding-block: clamp(2.5rem, 6vw, 4.5rem); border-top: 1px solid var(--line); }
+.ux-do h2, .home-about h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.03em; color: var(--claret); margin-bottom: 1.4rem; }
+.ux-do__list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.4rem); }
+.ux-do__list li { padding: 1.2rem 1.2rem 1.3rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); }
+.ux-do__list b { display: block; font-size: 1rem; color: var(--ink); margin-bottom: .45rem; }
+.ux-do__list span { font-size: .9rem; line-height: 1.5; color: var(--ink-soft); }
+
+.ux-cta__line { margin: 1rem auto 0; color: var(--ink-soft); max-width: 46ch; }
+.ux-cta__btns { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 1.6rem; }
+
+@media (max-width: 1000px) { .ux-do__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .home-work .ux-tiles--2 { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .ux-do__list { grid-template-columns: 1fr; } }

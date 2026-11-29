@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NWGN-CA — Non-profit Website Redesign · Garima Shrestha</title>
+  <meta name="description" content="Case study: redesigning the website of a Bay Area Nepalese women's non-profit into an elegant, warm, mobile-first home with clearer ways to join, donate and see the community." />
+  <meta name="theme-color" content="#0C45B0" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Garima Shrestha — UX Portfolio" />
+  <meta property="og:title" content="NWGN-CA — Non-profit Website Redesign · Garima Shrestha" />
+  <meta property="og:description" content="Case study: redesigning the website of a Bay Area Nepalese women's non-profit into an elegant, warm, mobile-first home with clearer ways to join, donate and see the community." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="case-behance.css?v=12" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" media="(prefers-color-scheme: light)" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64-white.png" media="(prefers-color-scheme: dark)" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap nav">
+      <a href="index.html" class="brand">Garima<span class="dot">.</span></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">≡</button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#work" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+        <a href="assets/Garima-Shrestha-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="bp">
+
+    <!-- COVER -->
+    <section class="bp-cover wrap">
+      <div class="bp-cover__text">
+        <h1 class="cs-title reveal">NWGN-CA</h1>
+        <p class="cs-tagline reveal" data-delay="1">Redesigned a Bay Area non-profit's website into a warm, mobile-first home for Nepalese women, with clearer ways to join, donate and see the community.</p>
+        <div class="snapshot reveal" data-delay="2"><div class="snapshot__cell"><div class="snapshot__k">Role</div><div class="snapshot__v">UX/UI Design · Front-End</div></div><div class="snapshot__cell"><div class="snapshot__k">Team</div><div class="snapshot__v">Me + Rishta Karki (content, forms)</div></div><div class="snapshot__cell"><div class="snapshot__k">Timeline</div><div class="snapshot__v">Jun – Nov 2026</div></div><div class="snapshot__cell"><div class="snapshot__k">Live site</div><div class="snapshot__v"><a href="https://www.nwgnca.com" class="link-underline" target="_blank" rel="noopener">nwgnca.com ↗</a></div></div></div>
+      </div>
+      <div class="bp-cover__screens reveal" data-delay="1"><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-after-hero.jpg?v=3" alt="Redesigned homepage: a group photo of members with the title at bottom left" loading="lazy" /></div></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/nwgnca-mobile-hero.jpg?v=3" alt="" loading="lazy" /></div></figure></div>
+    </section>
+
+    <!-- DESIGN THINKING -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Design thinking</h2>
+      <ol class="bp-steps reveal"><li><span class="bp-steps__n">1</span><b>Empathize</b><p>The audience is Nepalese women of all ages. The old site had gone down, so I recovered the mission, board and events from the Internet Archive.</p></li><li><span class="bp-steps__n">2</span><b>Define</b><p>Three problems: members' faces were hidden, joining and giving were hard to find, and content was lost.</p></li><li><span class="bp-steps__n">3</span><b>Ideate</b><p>A moodboard from non-profits and studios, adapted from playful to elegant, warm and calm.</p></li><li><span class="bp-steps__n">4</span><b>Prototype</b><p>Lo-fi wireframes and a lo-fi prototype of join, donate and mobile navigation, then about 60 rounds of hi-fi iteration.</p></li><li><span class="bp-steps__n">5</span><b>Test</b><p>Client reviews, checks at six screen widths from 1920 to 390px, a stress test, then launch with HTTPS.</p></li></ol>
+      <div class="bp-persona reveal">
+        <div><div class="persona__name">NWGN-CA</div><div class="persona__role">Client · women-led 501(c)(3), founded 2012</div></div>
+        <p>The old site was hard to use and didn't feel like the community.</p>
+        <p class="bp-persona__goal"><b>Goal:</b> put members' faces first and make Donate and Become a Member impossible to miss, without being pushy.</p>
+      </div>
+    </section>
+
+    <!-- FLOW -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Flow chart</h2>
+      <div class="bp-flow reveal" role="img" aria-label="Flows: join from the hero to the membership form and an email follow-up; donate from any section via the side Donate tab; on mobile, a hamburger menu and tap-to-open sections."><div class="bp-flow__row"><span class="bp-flow__label">Join</span><ol class="bp-path"><li><span class="bp-node bp-node--b">Hero</span></li><li><span class="bp-node ">Become a Member</span></li><li><span class="bp-node bp-node--y">Membership form</span></li><li><span class="bp-node bp-node--g bp-node--pill">Email follow-up</span></li></ol></div><div class="bp-flow__row"><span class="bp-flow__label">Donate</span><ol class="bp-path"><li><span class="bp-node bp-node--b">Any section</span></li><li><span class="bp-node ">Side Donate tab</span></li><li><span class="bp-node bp-node--y">Donation form</span></li><li><span class="bp-node bp-node--g bp-node--pill">Email follow-up</span></li></ol></div><div class="bp-flow__row"><span class="bp-flow__label">Mobile</span><ol class="bp-path"><li><span class="bp-node bp-node--b">Hamburger menu</span></li><li><span class="bp-node ">Tap-to-open sections</span></li><li><span class="bp-node bp-node--g bp-node--pill">Join or donate</span></li></ol></div></div>
+    </section>
+
+    <!-- WIREFRAME -->
+    <section class="bp-sec wrap">
+      <div class="bp-split">
+        <div class="bp-split__text reveal">
+          <h2 class="bp-h">Wireframe</h2>
+          <p>The homepage wireframe set the section order, the hero, the circle stats band and the side Donate tab.</p><p>The lo-fi prototype tested the three key flows: join, donate and the mobile menu.</p>
+        </div>
+        <div class="bp-canvas reveal" data-delay="1"><div class="bp-grid bp-grid--web"><figure class="bp-fig"><img class="bp-sheet" src="assets/nwgnca-wireframe.svg" alt="Lo-fi homepage wireframe" loading="lazy" /><figcaption>Homepage</figcaption></figure><figure class="bp-fig"><img class="bp-sheet" src="assets/nwgnca-lofi-flows.svg" alt="Lo-fi prototype of join, donate and mobile menu flows" loading="lazy" /><figcaption>Key flows</figcaption></figure></div></div>
+      </div>
+    </section>
+
+    <!-- USER INTERFACE -->
+    <section class="bp-sec wrap">
+      <div class="bp-split">
+        <div class="bp-split__text reveal">
+          <h2 class="bp-h">User interface</h2>
+          <p>A palette from the logo, serif headings and generous white space. The hero opens slowly from a rounded window to full bleed.</p><p>Photo and stat circles give social proof at a glance, and on phones every section collapses to a tap-to-open bar.</p>
+        </div>
+        <div class="bp-canvas reveal" data-delay="1"><div class="bp-grid bp-grid--web"><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-after-hero.jpg?v=3" alt="Homepage hero" loading="lazy" /></div><figcaption>Hero</figcaption></figure><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-impact.jpg?v=3" alt="Impact band with photo and stat circles" loading="lazy" /></div><figcaption>Impact band</figcaption></figure><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-membership-form.jpg?v=3" alt="Membership form" loading="lazy" /></div><figcaption>Membership form</figcaption></figure><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-donate.jpg?v=3" alt="Donate banner" loading="lazy" /></div><figcaption>Donate</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/nwgnca-mobile-hero.jpg?v=3" alt="Homepage on a phone" loading="lazy" /></div><figcaption>Phone</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/nwgnca-mobile-menu.jpg?v=3" alt="Mobile menu open" loading="lazy" /></div><figcaption>Menu</figcaption></figure></div></div>
+      </div>
+    </section>
+
+    <!-- TESTING -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Testing: before and after</h2>
+      <div class="bp-rounds reveal"><div class="bp-round"><b>Client feedback</b><p>Cards with initials for past presidents felt “AI-generated”, so they became a plain ruled list. Payments wait for later: apply now, email follow-up.</p></div><div class="bp-round"><b>Quality checks</b><p>Reduced-motion support, alt text, focus outlines, 44px touch targets, spam protection on five forms, and a security fix for a readable admin password.</p></div></div>
+      <div class="bp-ba reveal"><div class="bp-ba__row"><span class="bp-ba__tag bp-ba__tag--before">Before · old hero</span><div class="bp-canvas"><div class="bp-grid bp-grid--web-1"><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-before-hero.jpg?v=3" alt="Old hero: dark overlay, centered title over faces, three button colours" loading="lazy" /></div></figure></div></div></div><div class="bp-ba__row"><span class="bp-ba__tag bp-ba__tag--after">After testing · final</span><div class="bp-canvas"><div class="bp-grid bp-grid--web-1"><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/nwgnca-after-hero.jpg?v=3" alt="New hero: faces first, one title, two calm buttons" loading="lazy" /></div></figure></div></div></div></div>
+    </section>
+
+    <!-- DESIGN SYSTEM -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Design system</h2>
+      <div class="bp-ds reveal">
+        <div class="bp-ds__stack"><div class="bp-ds__block"><h3>Colour</h3><ul class="bp-swatches"><li><i style="background:#6E2232"></i><b>Wine</b><span>#6E2232</span></li><li><i style="background:#B23A3A"></i><b>Rose</b><span>#B23A3A</span></li><li><i style="background:#E6A93B"></i><b>Marigold</b><span>#E6A93B</span></li><li><i style="background:#F4E3DE"></i><b>Rose soft</b><span>#F4E3DE</span></li><li><i style="background:#FBF8F4"></i><b>Ivory</b><span>#FBF8F4</span></li><li><i style="background:#1F1A17"></i><b>Ink</b><span>#1F1A17</span></li></ul></div></div>
+        <div class="bp-ds__stack"><div class="bp-ds__block"><h3>Type</h3><div class="bp-type"><div><b>Headings</b><span>Playfair Display</span></div><div><b>Body</b><span>DM Sans</span></div></div></div><div class="bp-ds__block"><h3>Accessibility choices</h3><ul class="bp-chips"><li>Reduced-motion support</li><li>Alt text on every image</li><li>Skip link</li><li>Visible focus</li><li>44px touch targets</li><li>No horizontal scroll</li></ul></div></div>
+      </div>
+    </section>
+
+    <!-- OUTCOME -->
+    <section class="bp-sec wrap">
+      <div class="bp-outcome reveal">
+        <h2 class="bp-h">Outcome</h2>
+        <div class="bp-stats"><div class="bp-stat"><b>Live</b><span>on www.nwgnca.com with HTTPS</span></div><div class="bp-stat"><b>107</b><span>commits, no frameworks or build step</span></div><div class="bp-stat"><b>5</b><span>forms with spam protection</span></div></div>
+        <p>A real chapter, online with a site it can maintain itself: plain static files hosted free on GitHub Pages. Next: online payments, an events CMS and a Nepali-language toggle.</p>
+        <div class="bp-outcome__ctas"><a href="https://www.nwgnca.com" class="btn" target="_blank" rel="noopener">View the live site <span class="arrow">↗</span></a><a href="index.html#contact" class="btn btn--ghost">Let's talk <span class="arrow">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="section--tight wrap reveal">
+      <a href="index.html#work" class="link-underline">← Back to all case studies</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <div>
+        <a class="foot-big foot-next" href="bishal.html">Next: Bishal Imagery <span aria-hidden="true">→</span></a>
+        <div class="foot-meta" style="margin-top:1.5rem;">© 2026 Garima Shrestha. All rights reserved.</div>
+      </div>
+      <div class="foot-links">
+        <a href="mailto:gaaarima11@gmail.com" class="link-underline">Email</a>
+        <a href="assets/Garima-Shrestha-Resume.pdf" class="link-underline" target="_blank" rel="noopener">Resume</a>
+        <a href="index.html#work" class="link-underline">All case studies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js?v=3"></script>
+  <script src="zoom.js" defer></script>
+</body>
+</html>
