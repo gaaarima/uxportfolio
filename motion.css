@@ -1,0 +1,74 @@
+/* Apple-style polish + motion system, shared by every page.
+   Rules: ease in-out, never linear; no bounce on UI; exits faster than entrances;
+   heavy motion only for rare moments (page morph, first reveal). */
+:root {
+  --e-io: cubic-bezier(.65, 0, .35, 1);   /* ease-in-out: things that move */
+  --e-out: cubic-bezier(.22, 1, .36, 1);  /* entrances */
+  --e-in: cubic-bezier(.55, 0, 1, .45);   /* exits */
+  --t-fast: 150ms; --t-menu: 220ms;
+}
+
+/* ---- Card -> case study: the same element morphs across pages (View Transitions) ---- */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: 160ms var(--e-in) both vt-out; }
+::view-transition-new(root) { animation: 320ms var(--e-out) both vt-in; }
+::view-transition-group(*) { animation-duration: 420ms; animation-timing-function: var(--e-io); }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(8px); } }
+/* the cover is the morph target, so it must be visible on first paint */
+.bp-cover .reveal { opacity: 1; transform: none; }
+
+/* ---- Frosted header, 3 links + 1 contact pill ---- */
+.site-head { background: rgba(255,255,255,.72); backdrop-filter: saturate(1.8) blur(20px); -webkit-backdrop-filter: saturate(1.8) blur(20px); }
+.nav { height: 60px; }
+.nav-links a { min-height: 44px; display: inline-flex; align-items: center; transition: color var(--t-fast) var(--e-io); }
+.nav-links a.nav-cta { padding: 0 1.1rem; min-height: 36px; border-radius: 999px; background: var(--claret); color: #fff; font-weight: 600; transition: background var(--t-fast) var(--e-io); }
+.nav-links a.nav-cta:hover { background: var(--ink); color: #fff; }
+
+/* ---- Menu icon: crossfade with scale + blur, never snap ---- */
+.nav-toggle { position: relative; width: 44px; height: 44px; padding: 0; color: var(--ink); }
+.nav-toggle svg { position: absolute; inset: 10px; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; transition: opacity 200ms var(--e-io), transform 200ms var(--e-io), filter 200ms var(--e-io); }
+.nav-toggle .i-close { opacity: 0; transform: scale(.6) rotate(-45deg); filter: blur(3px); }
+.nav-toggle[aria-expanded="true"] .i-menu { opacity: 0; transform: scale(.6) rotate(45deg); filter: blur(3px); }
+.nav-toggle[aria-expanded="true"] .i-close { opacity: 1; transform: none; filter: none; }
+
+/* ---- Buttons: lift, no bounce; quick press feedback ---- */
+.btn { min-height: 48px; transition: background 200ms var(--e-io), box-shadow 200ms var(--e-io), transform 200ms var(--e-io), color 200ms var(--e-io); }
+.btn:active { transform: scale(.97); transition-duration: 90ms; }
+.btn .btn__label { display: inline-grid; }
+.btn .btn__label > span { grid-area: 1 / 1; transition: opacity 180ms var(--e-io), filter 180ms var(--e-io), transform 180ms var(--e-io); }
+.btn .btn__label > span + span { opacity: 0; filter: blur(4px); transform: translateY(6px); }
+.btn.is-done .btn__label > span:first-child { opacity: 0; filter: blur(4px); transform: translateY(-6px); }
+.btn.is-done .btn__label > span + span { opacity: 1; filter: none; transform: none; }
+.btn.pulse { animation: pulse 520ms var(--e-out); }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(12,69,176,.45); } 100% { box-shadow: 0 0 0 14px rgba(12,69,176,0); } }
+
+/* ---- Images reveal through a mask, not a plain fade ---- */
+.reveal .tile__img, .reveal.bp-fig, .reveal .bp-fig { clip-path: inset(0 0 100% 0 round var(--radius)); transition: clip-path 900ms var(--e-out); }
+.reveal.in .tile__img, .reveal.in.bp-fig, .reveal.in .bp-fig { clip-path: inset(0 0 0 0 round var(--radius)); }
+.bp-cover .reveal .bp-fig { clip-path: none; }
+
+/* Follow-through: card content settles a beat after the card */
+.tile.reveal .tile__body { opacity: 0; transform: translateY(10px); transition: opacity 600ms var(--e-out) 120ms, transform 600ms var(--e-out) 120ms; }
+.tile.reveal.in .tile__body { opacity: 1; transform: none; }
+
+/* ---- Footer links: real tap targets ---- */
+.foot-links a { min-height: 44px; display: inline-flex; align-items: center; }
+
+@media (max-width: 640px) {
+  .nav-links { inset: 60px 0 auto 0; transform: translateY(-8px) scale(.95); transform-origin: top center; opacity: 0; visibility: hidden; pointer-events: none;
+    transition: opacity var(--t-fast) var(--e-in), transform var(--t-fast) var(--e-in), visibility 0s linear var(--t-fast); }
+  .nav-links.open { transform: none; opacity: 1; visibility: visible; pointer-events: auto;
+    transition: opacity var(--t-menu) var(--e-out), transform var(--t-menu) var(--e-out), visibility 0s; }
+  .nav-links a { min-height: 52px; }
+  .nav-links a.nav-cta { margin-top: 1rem; width: 100%; justify-content: center; min-height: 48px; border-bottom: 0; }
+  /* stage the focus: dim what's behind the open menu */
+  .nav-scrim { position: fixed; inset: 60px 0 0 0; background: rgba(10,14,30,.35); z-index: 39; opacity: 0; pointer-events: none; transition: opacity var(--t-fast) var(--e-in); }
+  .nav-scrim.on { opacity: 1; pointer-events: auto; transition: opacity var(--t-menu) var(--e-out); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  .reveal .tile__img, .reveal .bp-fig, .reveal.bp-fig { clip-path: none !important; }
+  .tile.reveal .tile__body { opacity: 1; transform: none; }
+}

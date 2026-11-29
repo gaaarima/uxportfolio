@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="motion.css?v=1" />
   <link rel="stylesheet" href="case-behance.css?v=12" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" media="(prefers-color-scheme: light)" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64-white.png" media="(prefers-color-scheme: dark)" />
@@ -25,12 +26,12 @@
   <header class="site-head">
     <div class="wrap nav">
       <a href="index.html" class="brand">Garima<span class="dot">.</span></a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">≡</button>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       <nav class="nav-links" aria-label="Primary">
         <a href="index.html#work" aria-current="page">Work</a>
         <a href="about.html">About</a>
         <a href="assets/Garima-Shrestha-Resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="index.html#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
@@ -44,7 +45,7 @@
         <p class="cs-tagline reveal" data-delay="1">Part 2 of the <a href="inventory-app.html" class="link-underline">Inventory App</a>: an operations app for a real ice-cream business, designed from their weekly Excel routine and now running their week.</p>
         <div class="snapshot reveal" data-delay="2"><div class="snapshot__cell"><div class="snapshot__k">Role</div><div class="snapshot__v">UX &amp; Product Design</div></div><div class="snapshot__cell"><div class="snapshot__k">Timeline</div><div class="snapshot__v">2025</div></div><div class="snapshot__cell"><div class="snapshot__k">Team</div><div class="snapshot__v">Me + Vijay (AI layer)</div></div><div class="snapshot__cell"><div class="snapshot__k">Outcome</div><div class="snapshot__v">Live in weekly operations</div></div></div>
       </div>
-      <div class="bp-cover__screens bp-cover__screens--solo reveal" data-delay="1"><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/pints-top-signin.jpg?v=3" alt="The Pints of Joy inventory sign-in for the Sunnyvale, Fremont and Palo Alto stores" loading="lazy" /></div></figure></div>
+      <div class="bp-cover__screens bp-cover__screens--solo reveal" style="view-transition-name:vt-pints" data-delay="1"><figure class="bp-fig"><div class="bp-browser"><div class="bp-browser__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="assets/pints-top-signin.jpg?v=3" alt="The Pints of Joy inventory sign-in for the Sunnyvale, Fremont and Palo Alto stores" loading="lazy" /></div></figure></div>
     </section>
 
     <!-- DESIGN THINKING -->

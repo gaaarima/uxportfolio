@@ -1,22 +1,43 @@
 // Garima Shrestha — Portfolio interactions
 (function () {
-  // Mobile nav toggle
+  // Mobile nav toggle: icon crossfades in CSS, background dims (no text swaps)
   var toggle = document.querySelector(".nav-toggle");
   var links = document.querySelector(".nav-links");
   if (toggle && links) {
-    toggle.addEventListener("click", function () {
-      var open = links.classList.toggle("open");
+    var scrim = document.createElement("div");
+    scrim.className = "nav-scrim"; scrim.setAttribute("aria-hidden", "true");
+    document.body.appendChild(scrim);
+    var setOpen = function (open) {
+      links.classList.toggle("open", open);
+      scrim.classList.toggle("on", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      toggle.textContent = open ? "✕" : "≡";
-    });
-    links.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") {
-        links.classList.remove("open");
-        toggle.setAttribute("aria-expanded", "false");
-        toggle.textContent = "≡";
-      }
-    });
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Menu");
+    };
+    toggle.addEventListener("click", function () { setOpen(!links.classList.contains("open")); });
+    scrim.addEventListener("click", function () { setOpen(false); });
+    links.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
   }
+
+  // Stagger grid items 50ms apart instead of all at once
+  document.querySelectorAll(".tiles, .ux-do__list, .ux-glance").forEach(function (grid) {
+    Array.prototype.forEach.call(grid.children, function (el, i) {
+      if (el.classList.contains("reveal")) el.style.transitionDelay = (i * 50) + "ms";
+    });
+  });
+
+  // Copy email: the button pulses and its label crossfades to "Copied"
+  document.querySelectorAll("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var done = function () {
+        b.classList.remove("pulse"); void b.offsetWidth;
+        b.classList.add("pulse", "is-done");
+        clearTimeout(b._t); b._t = setTimeout(function () { b.classList.remove("is-done"); }, 1800);
+      };
+      if (navigator.clipboard) navigator.clipboard.writeText(b.getAttribute("data-copy")).then(done, function () { location.href = "mailto:" + b.getAttribute("data-copy"); });
+      else location.href = "mailto:" + b.getAttribute("data-copy");
+    });
+  });
 
   // Scroll reveal
   var items = document.querySelectorAll(".reveal");

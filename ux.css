@@ -32,3 +32,30 @@
   .ux-hero__lead { font-size: 1rem; }
   .ux-hero .home-hero__cta .btn { flex: 1 1 100%; justify-content: center; }
 }
+
+/* ---- Apple-leaning polish: more air, softer cards, crisper type (same palette and fonts) ---- */
+.home-work__head h2 { font-size: clamp(2rem, 4.4vw, 3rem); letter-spacing: -.035em; }
+.home-work .tile { background: #fff; border: 1px solid rgba(0,0,0,.06); border-radius: 22px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 28px -18px rgba(12,30,80,.25); transition: box-shadow 300ms cubic-bezier(.65,0,.35,1), transform 300ms cubic-bezier(.65,0,.35,1); }
+.home-work .tile:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(0,0,0,.04), 0 22px 44px -22px rgba(12,30,80,.35); }
+.home-work .tile__img { background: #F5F5F7; border-radius: 0; }
+.home-work .tile__img img { transition: transform 500ms cubic-bezier(.65,0,.35,1); }
+.home-work .tile:hover .tile__img img { transform: scale(1.03); }
+.home-work .tile__body { padding: 1.4rem 1.5rem 1.6rem; }
+.home-work .tile__title { font-size: 1.45rem; letter-spacing: -.02em; }
+.tile__more { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* At a glance strip */
+.ux-glance-wrap { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.ux-glance { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: clamp(.6rem, 1.6vw, 1rem); }
+.ux-glance li { background: #F5F5F7; border-radius: 18px; padding: 1.2rem 1.3rem 1.3rem; }
+.ux-glance b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 3.2vw, 2.3rem); letter-spacing: -.03em; color: var(--claret); line-height: 1.1; }
+.ux-glance span { display: block; margin-top: .35rem; font-size: .9rem; line-height: 1.4; color: var(--ink-soft); }
+.ux-glance li:last-child b { font-size: clamp(1.15rem, 2vw, 1.5rem); padding-top: .35em; }
+.ux-do__list li { background: #F5F5F7; border: 0; border-radius: 18px; }
+.home-work { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
+@media (max-width: 800px) { .ux-glance { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 640px) { .ux-cta__btns .btn { flex: 1 1 100%; justify-content: center; } }
+.ux-count { white-space: nowrap; }
+@media (max-width: 640px) { .home-work__head { flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; } }
+.ux-cta__btns .btn { margin-top: 0; }
+button.btn { font: inherit; font-family: var(--body); font-weight: 600; font-size: .92rem; letter-spacing: .02em; line-height: inherit; }
