@@ -10,9 +10,9 @@
 .ux-meta li { font-size: .76rem; padding: .3rem .65rem; border-radius: 999px; background: #fff; border: 1px solid var(--line); color: var(--ink-soft); }
 
 .ux-do { padding-block: clamp(2.5rem, 6vw, 4.5rem); border-top: 1px solid var(--line); }
-.ux-do h2, .home-about h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.03em; color: var(--claret); margin-bottom: 1.4rem; }
-.ux-do__list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.4rem); }
-.ux-do__list li { padding: 1.2rem 1.2rem 1.3rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); }
+.ux-do h2, .home-about h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.03em; color: var(--ink); margin-bottom: 1.4rem; }
+.ux-do__list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.4rem); }
+.ux-do__list li { padding: 1.2rem 1.2rem 1.3rem; border-radius: var(--radius); background: var(--surface-alt); border: 1px solid var(--line); }
 .ux-do__list b { display: block; font-size: 1rem; color: var(--ink); margin-bottom: .45rem; }
 .ux-do__list span { font-size: .9rem; line-height: 1.5; color: var(--ink-soft); }
 
@@ -24,11 +24,11 @@
 @media (max-width: 560px) { .ux-do__list { grid-template-columns: 1fr; } }
 
 /* Hero: same "Portfolio 2026" scale as the main site, tuned for phones */
-.ux-hero .display { font-size: min(21vw, 27vh); }
+.ux-hero .display { font-size: min(17vw, 21vh); }
 @media (max-width: 640px) {
   .ux-hero { min-height: auto; padding-block: 3.5rem 4rem; }
   .ux-hero__kicker { font-size: .7rem; letter-spacing: .1em; line-height: 1.6; }
-  .ux-hero .display { font-size: 24vw; }
+  .ux-hero .display { font-size: 21vw; }
   .ux-hero__lead { font-size: 1rem; }
   .ux-hero .home-hero__cta .btn { flex: 1 1 100%; justify-content: center; }
 }
@@ -48,7 +48,7 @@
 .ux-glance-wrap { padding-top: clamp(2rem, 5vw, 3.5rem); }
 .ux-glance { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: clamp(.6rem, 1.6vw, 1rem); }
 .ux-glance li { background: #F5F5F7; border-radius: 18px; padding: 1.2rem 1.3rem 1.3rem; }
-.ux-glance b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 3.2vw, 2.3rem); letter-spacing: -.03em; color: var(--claret); line-height: 1.1; }
+.ux-glance b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 3.2vw, 2.3rem); letter-spacing: -.03em; color: var(--primary); line-height: 1.1; }
 .ux-glance span { display: block; margin-top: .35rem; font-size: .9rem; line-height: 1.4; color: var(--ink-soft); }
 .ux-glance li:last-child b { font-size: clamp(1.15rem, 2vw, 1.5rem); padding-top: .35em; }
 .ux-do__list li { background: #F5F5F7; border: 0; border-radius: 18px; }

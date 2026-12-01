@@ -22,7 +22,7 @@
 .site-head { background: rgba(255,255,255,.72); backdrop-filter: saturate(1.8) blur(20px); -webkit-backdrop-filter: saturate(1.8) blur(20px); }
 .nav { height: 60px; }
 .nav-links a { min-height: 44px; display: inline-flex; align-items: center; transition: color var(--t-fast) var(--e-io); }
-.nav-links a.nav-cta { padding: 0 1.1rem; min-height: 36px; border-radius: 999px; background: var(--claret); color: #fff; font-weight: 600; transition: background var(--t-fast) var(--e-io); }
+.nav-links a.nav-cta { padding: 0 1.1rem; min-height: 36px; border-radius: 999px; background: var(--primary); color: #fff; font-weight: 600; transition: background var(--t-fast) var(--e-io); }
 .nav-links a.nav-cta:hover { background: var(--ink); color: #fff; }
 
 /* ---- Menu icon: crossfade with scale + blur, never snap ---- */
