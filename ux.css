@@ -23,12 +23,12 @@
 @media (max-width: 700px) { .home-work .ux-tiles--2 { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .ux-do__list { grid-template-columns: 1fr; } }
 
-/* Hero: same "Portfolio 2026" scale as the main site, tuned for phones */
-.ux-hero .display { font-size: min(17vw, 21vh); }
+/* Hero: one big "Portfolio" heading, same scale as the main site, tuned for phones */
+.ux-hero .display { font-size: min(19vw, 25vh); }
 @media (max-width: 640px) {
   .ux-hero { min-height: auto; padding-block: 3.5rem 4rem; }
   .ux-hero__kicker { font-size: .7rem; letter-spacing: .1em; line-height: 1.6; }
-  .ux-hero .display { font-size: 21vw; }
+  .ux-hero .display { font-size: 26vw; }
   .ux-hero__lead { font-size: 1rem; }
   .ux-hero .home-hero__cta .btn { flex: 1 1 100%; justify-content: center; }
 }
